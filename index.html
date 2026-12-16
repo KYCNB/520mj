@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>给宝宝 — 张梦杰</title>
+<style>
+:root{--black:#000;--white:#f5f5f7;--gray:#86868b;--blue:#2997ff;--line:#303033}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#000;color:var(--white);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}.nav{height:48px;position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(0,0,0,.72);backdrop-filter:blur(18px);border-bottom:1px solid #ffffff16}.navin{max-width:1024px;height:100%;margin:auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;font-size:12px;color:#d6d6d9}.logo{font-size:17px;font-weight:600;letter-spacing:-.04em}.navtag{color:#a1a1a6}
+.hero{min-height:850px;padding:155px 24px 90px;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 66%,#17263e 0%,#090f1b 36%,#000 72%)}
+.kicker{font-size:14px;letter-spacing:.16em;color:#a1a1a6;font-weight:500}.hero h1{font-size:clamp(58px,10vw,116px);line-height:1.02;letter-spacing:-.075em;font-weight:650;margin:28px 0 18px}.hero h1 span{display:block;background:linear-gradient(180deg,#fff 20%,#aeb8c9 100%);background-clip:text;-webkit-background-clip:text;color:transparent}.hero p{font-size:clamp(18px,2.4vw,24px);line-height:1.5;color:#a1a1a6;margin:0;letter-spacing:-.025em}.hero p b{color:#f5f5f7;font-weight:500}
+.cta{display:inline-flex;align-items:center;gap:8px;color:var(--blue);font-size:17px;margin-top:28px}.cta:hover{text-decoration:underline}
+.orb{position:absolute;z-index:0;top:440px;width:min(660px,88vw);height:min(660px,88vw);border-radius:50%;background:radial-gradient(circle at 32% 25%,#fff4e9 0%,#e1d6d7 8%,#b9c8d8 20%,#829db8 36%,#4d698b 53%,#263c5b 69%,#111d31 84%,#080d17 100%);box-shadow:0 0 110px #789bc044,inset -35px -45px 90px #050a14aa,inset 18px 18px 55px #fff2;opacity:.96}.orb:before{content:"";position:absolute;inset:7%;border-radius:50%;border:1px solid #ffffff30;box-shadow:inset 0 0 95px #d9eaff20}.orb:after{content:"";position:absolute;inset:16%;border-radius:50%;background:radial-gradient(ellipse at 34% 28%,#ffffff66,transparent 43%);filter:blur(24px)}.hero>.kicker,.hero>h1,.hero>p,.hero>.cta,.hero>.hero-bottom{position:relative;z-index:1}
+.hero-bottom{position:absolute;bottom:35px;color:#66666b;font-size:11px;letter-spacing:.2em}
+.section{padding:150px 24px;max-width:1100px;margin:auto}.center{text-align:center}.eyebrow{font-size:13px;color:var(--gray);letter-spacing:.14em;margin-bottom:24px}.headline{font-size:clamp(42px,7vw,76px);line-height:1.08;letter-spacing:-.065em;font-weight:650;margin:0}.sub{font-size:clamp(18px,2.2vw,24px);line-height:1.55;color:var(--gray);max-width:720px;margin:25px auto 0;letter-spacing:-.025em}
+.darkcard{margin:70px auto 0;max-width:940px;border-radius:28px;padding:70px 30px;background:linear-gradient(145deg,#151518,#080809);border:1px solid #ffffff12;text-align:center;overflow:hidden;position:relative}.darkcard:before{content:"";position:absolute;width:520px;height:520px;left:50%;top:50%;transform:translate(-50%,-50%);background:radial-gradient(circle,#23334c55,transparent 68%);pointer-events:none}.cardcontent{position:relative}.cardlabel{font-size:12px;letter-spacing:.18em;color:#86868b}.date{font-size:clamp(24px,4vw,40px);font-weight:600;letter-spacing:-.04em;margin:18px 0 48px}.timer{display:grid;grid-template-columns:repeat(4,1fr);max-width:700px;margin:auto;gap:15px}.unit strong{display:block;font-size:clamp(42px,7vw,76px);letter-spacing:-.07em;font-weight:600;font-variant-numeric:tabular-nums}.unit span{font-size:12px;color:#86868b;letter-spacing:.12em}.caption{color:#86868b;font-size:14px;margin-top:40px}
+.quote{font-size:clamp(28px,5vw,52px);font-weight:600;letter-spacing:-.055em;line-height:1.35;max-width:850px;margin:35px auto}.quote em{font-style:normal;color:#86868b}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:70px}.tile{min-height:420px;border-radius:26px;background:#111113;padding:48px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative}.tile h3{font-size:clamp(28px,4vw,44px);line-height:1.12;letter-spacing:-.06em;margin:14px 0}.tile p{font-size:16px;color:#86868b;line-height:1.6;max-width:340px}.tile .small{font-size:12px;color:#86868b;letter-spacing:.14em}.tile-art{font-size:100px;align-self:center;filter:drop-shadow(0 20px 30px #5c426b55)}.tile:nth-child(2){background:linear-gradient(145deg,#101b2b,#08090d)}.tile:nth-child(2) .tile-art{font-size:110px;color:#d6c5ff}
+.promise{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#29292c;margin-top:65px;border:1px solid #29292c;border-radius:20px;overflow:hidden}.promise div{background:#080809;padding:32px 27px;min-height:160px}.promise b{font-size:13px;color:#86868b;font-weight:500}.promise h4{font-size:20px;margin:18px 0 8px;letter-spacing:-.04em}.promise p{font-size:14px;line-height:1.6;color:#86868b;margin:0}
+.end{padding:170px 24px 125px;text-align:center;background:radial-gradient(ellipse at 50% 100%,#1c2639 0%,#000 65%)}.end .headline{max-width:900px;margin:auto}.end .sub{margin-top:28px}.endmark{font-size:22px;color:#c6b8d9;margin-bottom:28px}.end small{display:block;color:#626269;margin-top:75px;font-size:11px;letter-spacing:.16em}
+footer{border-top:1px solid #242427;padding:24px;display:flex;justify-content:space-between;max-width:1050px;margin:auto;color:#626269;font-size:11px}
+@media(max-width:700px){.hero{min-height:760px;padding-top:140px}.orb{top:430px}.section{padding:100px 22px}.darkcard{padding:48px 16px;margin-top:45px;border-radius:20px}.timer{gap:5px}.unit strong{font-size:36px}.unit span{font-size:10px}.split{grid-template-columns:1fr}.tile{min-height:340px;padding:32px}.promise{grid-template-columns:1fr 1fr}.promise div{padding:24px 18px}.end{padding:120px 22px 90px}footer{font-size:9px}}
+@media(max-width:390px){.promise{grid-template-columns:1fr}.timer{grid-template-columns:repeat(2,1fr);row-gap:25px}}
+
+    .site-footer {
+      width: min(1120px, calc(100% - 48px));
+      margin: 0 auto;
+      padding: 30px 0 34px;
+      border-top: 1px solid rgba(255,255,255,.12);
+      color: rgba(235,238,255,.58);
+      font-size: 13px;
+      line-height: 1.8;
+      letter-spacing: -.01em;
+      text-align: center;
+    }
+    .site-footer a {
+      color: inherit;
+      text-decoration: none;
+      transition: color .2s ease;
+    }
+    .site-footer a:hover { color: #fff; }
+    .site-footer .footer-brand {
+      color: rgba(255,255,255,.82);
+      font-weight: 600;
+    }
+    @media (max-width: 640px) {
+      .site-footer { width: calc(100% - 36px); font-size: 12px; }
+      .site-footer .footer-links { display: block; margin-top: 4px; }
+    }
+
+  </style>
+</head>
+<body>
+<header class="nav"><div class="navin"><div class="logo">♡</div><div>专属于 张梦杰</div><div class="navtag">给我的宝宝</div></div></header>
+<main>
+<section class="hero">
+<div class="kicker">A LITTLE SOMETHING, JUST FOR YOU</div>
+<h1><span>你好，宝宝。</span><span>你是我的</span><span>唯一偏爱。</span></h1>
+<p>世界有很多美好。<br>而我最想珍藏的，是<strong>张梦杰</strong>。</p>
+<a class="cta" href="#story">看看我为你准备的 <span>⌄</span></a>
+<div class="orb"></div>
+<div class="hero-bottom">MADE WITH LOVE · ONLY FOR YOU</div>
+</section>
+<section class="section center" id="story">
+<div class="eyebrow">从某个特别的夜晚开始</div>
+<h2 class="headline">我们的故事，<br>正在成为最喜欢的故事。</h2>
+<p class="sub">2026 年 11 月 5 日，晚上 11 点。<br>从那一刻开始，“我”和“你”有了一个更浪漫的名字：我们。</p>
+<div class="darkcard"><div class="cardcontent">
+<div class="cardlabel">SINCE THE NIGHT WE CHOSE EACH OTHER</div>
+<div class="date">2026.11.05　23:00</div>
+<div class="timer">
+<div class="unit"><strong id="days">000</strong><span>天 DAYS</span></div>
+<div class="unit"><strong id="hours">00</strong><span>小时 HRS</span></div>
+<div class="unit"><strong id="minutes">00</strong><span>分钟 MIN</span></div>
+<div class="unit"><strong id="seconds">00</strong><span>秒 SEC</span></div>
+</div>
+<div class="caption" id="timerCaption">每一秒，都值得被好好珍惜。</div>
+</div></div>
+</section>
+<section class="section center">
+<div class="eyebrow">A NOTE FROM ME TO YOU</div>
+<h2 class="headline">关于爱，<br>我想说得简单一点。</h2>
+<p class="quote">“不是世界突然变得特别，<br>是因为有了你，<em>普通的日子也值得期待。</em>”</p>
+<p class="sub">宝宝，谢谢你走进我的生活。想和你分享晚风、晚餐、路边的小花，也想在每一个不那么容易的日子里，做那个愿意陪在你身边的人。</p>
+</section>
+<section class="section">
+<div class="center"><div class="eyebrow">THE LITTLE THINGS</div><h2 class="headline">把喜欢，放进日常。</h2><p class="sub">爱不只是某个纪念日。更是无数个普通瞬间里，依然想起你。</p></div>
+<div class="split">
+<div class="tile"><div><div class="small">01 — MY FAVORITE PERSON</div><h3>你出现以后，<br>日常有了光。</h3><p>看到好看的云、好吃的东西、好玩的事情，第一个想分享的人总是你。</p></div><div class="tile-art">✳</div></div>
+<div class="tile"><div><div class="small">02 — ALWAYS ON YOUR SIDE</div><h3>不止今天。<br>还有每一个明天。</h3><p>想认真听你说话，尊重你的想法，陪你一起成长，也给彼此自由和安心。</p></div><div class="tile-art">♡</div></div>
+</div>
+<div class="promise">
+<div><b>01 / PROMISE</b><h4>认真倾听</h4><p>你的每一种情绪，都值得被理解。</p></div>
+<div><b>02 / PROMISE</b><h4>坚定选择</h4><p>在人海里，依然一次次选择你。</p></div>
+<div><b>03 / PROMISE</b><h4>分享生活</h4><p>把平凡的小事，过成两个人的浪漫。</p></div>
+</div>
+</section>
+<section class="end">
+<div class="endmark">♡</div>
+<h2 class="headline">张梦杰，<br>往后的故事，也请多多指教。</h2>
+<p class="sub">我喜欢你。不是一句漂亮的话，<br>而是想用很多很多个平凡的日子，慢慢告诉你。</p>
+<small>WITH LOVE, FOR MY BABY · FOREVER & ALWAYS</small>
+</section>
+</main>
+<footer><span>♡　给宝宝的专属页面</span><span>DESIGNED WITH LOVE</span></footer>
+<script>
+const start=new Date('2026-11-05T23:00:00+09:00');
+const pad=n=>String(n).padStart(2,'0');
+function update(){
+ let diff=Date.now()-start;
+ if(diff<0){diff=-diff;document.getElementById('timerCaption').textContent='距离我们的纪念时刻，还有一点点时间。'}
+ else{document.getElementById('timerCaption').textContent='从那一晚开始，每一秒都值得珍惜。'}
+ const d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),m=Math.floor(diff%3600000/60000),s=Math.floor(diff%60000/1000);
+ document.getElementById('days').textContent=String(d).padStart(3,'0');
+ document.getElementById('hours').textContent=pad(h);document.getElementById('minutes').textContent=pad(m);document.getElementById('seconds').textContent=pad(s);
+}
+update();setInterval(update,1000);
+</script>
+
+  <footer class="site-footer">
+    <div>© 2026 <span class="footer-brand">小孔创新</span> · 保留所有权利。</div>
+    <div class="footer-links">
+      <a href="mailto:kyc@kycnb.top">联系我们</a>
+      <span aria-hidden="true"> | </span>
+      <a href="https://www.kycnb.top/privacy/" target="_blank" rel="noopener noreferrer">隐私政策</a>
+      <span aria-hidden="true"> | </span>
+      <a href="https://www.kycnb.top/terms/" target="_blank" rel="noopener noreferrer">服务条款</a>
+    </div>
+    <div>这份专属心意，仅献给张梦杰。</div>
+  </footer>
+
+
+</body></html>
